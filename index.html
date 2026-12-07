@@ -1,122 +1,21 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jean Vandame – Direction artistique et motion design</title>
-<meta name="description" content="Portfolio de Jean Vandame, direction artistique et motion design, Paris.">
-<meta property="og:title" content="Jean Vandame – Direction artistique et motion design">
-<meta name="theme-color" content="#ff0a14">
-<link rel="icon" type="image/svg+xml" href="logo/favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Poppins:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/shared.css">
-<link rel="stylesheet" href="css/accueil.css">
-<link rel="stylesheet" href="css/fluide.css">
-</head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="etoile" viewBox="0 0 100 100"><path d="M50 0C54 30 70 46 100 50C70 54 54 70 50 100C46 70 30 54 0 50C30 46 46 30 50 0Z"/></symbol>
-  <symbol id="fleche" viewBox="0 0 24 24"><path d="M4 11h12.2l-5.6-5.6L12 4l8 8-8 8-1.4-1.4 5.6-5.6H4z"/></symbol>
-</svg>
-<div class="grain" aria-hidden="true"></div>
-<header class="barre">
-  <a class="logo" href="index.html" aria-label="Jean Vandame, accueil"><picture><source media="(max-width:760px)" srcset="logo/logo-marque.svg"><img src="logo/logo-barre.svg" alt="Jean Vandame"></picture></a>
-  <nav aria-label="Menu principal">
-    <a href="projets.html">Projets</a>
-    <a href="index.html#apropos">À propos</a>
-    <a href="index.html#contact">Contact</a>
-    <span class="dispo"><i></i>Ouvert aux projets</span>
-  </nav>
-</header>
-<!-- ===== MUR DE PROJETS ===== -->
-<section class="mur" aria-label="Aperçu des projets">
-  <div class="mur-grille" id="mur"></div>
-  <div class="carte">
-    <h1><span class="l"><span>Jean</span></span><span class="l"><span>Vandame</span></span></h1>
-    <div class="bas">
-      <p>Direction artistique et motion design. Des silhouettes à angles vifs, du rouge, du grain.</p>
-      <a class="bouton" href="projets.html">Choisis ton projet <svg><use href="#fleche"/></svg></a>
-    </div>
-  </div>
-  <div class="indice" aria-hidden="true">Scroll<i></i></div>
-</section>
-
-<!-- ===== ZOOM AU SCROLL : 3 PROJETS PHARES ===== -->
-<section class="intro-zoom">
-  <h2>Trois projets <em>à voir de près</em></h2>
-  <p>Méduse, Monsieur et Play 4 Life. Descends, l'image s'ouvre.</p>
-</section>
-
-<!-- Projet 1 : la vidéo meduse.mp4 se lance si tu l'ajoutes au dépôt. Sinon, l'image s'affiche. -->
-<section class="zoom" aria-labelledby="z1">
-  <div class="zoom-scene">
-    <div class="zoom-media">
-      <video muted loop playsinline autoplay preload="metadata" poster="img/visuels/img-meduse.jpg"><source src="video/meduse.mp4" type="video/mp4"></video>
-    </div>
-    <span class="zoom-num">01 / 03</span>
-    <div class="zoom-titre">
-      <h3 id="z1">Méduse</h3>
-      <div class="infos">
-        <div class="tags"><span>Animation</span><span>Direction artistique</span></div>
-        <p>Persée, Méduse, deux couleurs et du grain. 1 min 20 d'animation.</p>
-        <a href="projets/meduse.html">Voir le projet</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="zoom" aria-labelledby="z2">
-  <div class="zoom-scene">
-    <div class="zoom-media contain" style="--fond:#b3001b"><img src="img/visuels/img-monsieur.jpg" alt="Personnage noir aux yeux blancs en larmes, manteau rouge, fond rayé rouge et blanc"></div>
-    <span class="zoom-num">02 / 03</span>
-    <div class="zoom-titre">
-      <h3 id="z2">Monsieur</h3>
-      <div class="infos">
-        <div class="tags"><span>Illustration</span></div>
-        <p>Une silhouette, trois couleurs, des angles vifs.</p>
-        <a href="projets/monsieur.html">Voir le projet</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Projet 3 : remplace le bloc jaune par <img src="img/visuels/img-play4life.jpg" alt="..."> quand tu as le visuel -->
-<section class="zoom" aria-labelledby="z3">
-  <div class="zoom-scene">
-    <div class="zoom-media p4l"><svg aria-hidden="true"><use href="#etoile"/></svg></div>
-    <span class="zoom-num">03 / 03</span>
-    <div class="zoom-titre">
-      <h3 id="z3" style="color:var(--rouge);text-shadow:none">Play 4 Life</h3>
-      <div class="infos">
-        <div class="tags"><span>Motion design</span><span>TF1</span></div>
-        <p>Direction artistique et motion design pour TF1.</p>
-        <a href="projets/play4life.html">Voir le projet</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== À PROPOS ===== -->
-<section class="apropos" id="apropos">
-  <h2>Des formes dures, <em>des émotions vraies.</em></h2>
-  <div class="txt">
-    <p>Je m'appelle Jean, j'ai 23 ans. Je prépare un master Direction Artistique et Motion Design à LISAA Paris, en alternance comme assistant DA chez TF1 Factory.</p>
-    <p>J'aime raconter une histoire en une image, et la faire bouger juste ce qu'il faut.</p>
-    <ul><li>Motion 2D</li><li>3D Blender</li><li>Illustration</li><li>Print</li><li>DA</li></ul>
-  </div>
-</section>
-
-<!-- ===== CONTACT ===== -->
-<footer class="contact" id="contact">
-  <h2>On en parle ?</h2>
-  <div class="lignes">
-    <a class="mail" href="mailto:jeanvand@gmail.com">jeanvand@gmail.com</a>
-    <small>Jean Vandame, Paris</small>
-  </div>
-</footer>
-<script src="js/accueil.js"></script>
-<script src="js/fluide.js"></script>
-</body>
-</html>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jean Vandame — Motion design &amp; direction artistique</title><meta name="description" content="Portfolio de Jean Vandame, motion designer et directeur artistique à Paris."><meta name="theme-color" content="#e4ff00">
+<link rel="icon" href="logo/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Poppins:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/site.css"></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="etoile" viewBox="0 0 100 100"><path d="M50 0 61 39 100 50 61 61 50 100 39 61 0 50 39 39Z"/></symbol></svg><header class="barre"><a class="logo" href="index.html" aria-label="Accueil"><img src="logo/logo-marque.svg" alt=""><span>Jean Vandame</span></a>
+<nav><a href="index.html#projets">Projets</a><a href="index.html#apropos">À propos</a><a href="index.html#contact">Contact</a></nav></header>
+<main>
+<section class="hero"><div class="bras" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<svg class="etoile e1" viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><svg class="etoile e2" viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg>
+<h1><span><i>Jean</i></span><span><i><b class="slab" style="font-weight:400">Vandame</b></i></span></h1>
+<p class="sous">Motion designer &amp; <b>directeur artistique</b>. Des aplats, des angles vifs, du grain — à Paris.</p>
+<div class="cta"><a class="btn" href="#projets">Voir les projets ↓</a></div></section>
+<div class="band" aria-hidden="true"><div><span>Motion design</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Direction artistique</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Illustration</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>3D Blender</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Paris</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Ouvert aux projets</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Motion design</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Direction artistique</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Illustration</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>3D Blender</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Paris</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Ouvert aux projets</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Motion design</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Direction artistique</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Illustration</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>3D Blender</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Paris</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Ouvert aux projets</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Motion design</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Direction artistique</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Illustration</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>3D Blender</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Paris</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg><span>Ouvert aux projets</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg></div></div>
+<section class="projets" id="projets"><div class="titre-sec"><h2>Mes <em>projets</em></h2><p>12 projets · cliquez pour ouvrir</p></div>
+<div class="collage"><a class="tuile" href="projets/meduse.html"><div class="cadre"><img src="img/visuels/img-meduse.jpg" alt="Méduse" loading="lazy"></div><div class="leg"><b>01</b><span>Méduse</span></div><p class="role">Motion design · Illustration · Animation</p></a><a class="tuile" href="projets/monsieur.html"><div class="cadre"><img src="img/visuels/img-monsieur.jpg" alt="Monsieur" loading="lazy"></div><div class="leg"><b>02</b><span>Monsieur</span></div><p class="role">Illustration</p></a><a class="tuile vide" href="projets/play4life.html"><div class="cadre"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#etoile"/></svg></div><div class="leg"><b>03</b><span>Play 4 Life</span></div><p class="role">Motion design · TF1</p></a><a class="tuile" href="projets/carton-tv.html"><div class="cadre"><img src="img/visuels/img-carton-tv.jpg" alt="Carton TV" loading="lazy"></div><div class="leg"><b>04</b><span>Carton TV</span></div><p class="role">Illustration</p></a><a class="tuile" href="projets/carton-foot.html"><div class="cadre"><img src="img/visuels/img-carton-foot.jpg" alt="Carton Foot" loading="lazy"></div><div class="leg"><b>05</b><span>Carton Foot</span></div><p class="role">Illustration</p></a><a class="tuile" href="projets/toid.html"><div class="cadre"><img src="img/visuels/img-toid.jpg" alt="TOID" loading="lazy"></div><div class="leg"><b>06</b><span>TOID</span></div><p class="role">Affiche · Illustration</p></a><a class="tuile" href="projets/qualbo.html"><div class="cadre"><img src="img/visuels/img-qualbo.jpg" alt="Qualbo" loading="lazy"></div><div class="leg"><b>07</b><span>Qualbo</span></div><p class="role">Affiche · RATP</p></a><a class="tuile" href="projets/uma.html"><div class="cadre"><img src="img/visuels/img-uma.jpg" alt="UMÀ" loading="lazy"></div><div class="leg"><b>08</b><span>UMÀ</span></div><p class="role">Affiche DOOH</p></a><a class="tuile" href="projets/aquarium.html"><div class="cadre"><img src="img/visuels/img-aquarium.jpg" alt="Aquarium" loading="lazy"></div><div class="leg"><b>09</b><span>Aquarium</span></div><p class="role">Print</p></a><a class="tuile" href="projets/qonto.html"><div class="cadre"><img src="img/visuels/img-qonto.jpg" alt="Qonto" loading="lazy"></div><div class="leg"><b>10</b><span>Qonto</span></div><p class="role">Motion design · Titrage</p></a><a class="tuile" href="projets/bose.html"><div class="cadre"><img src="img/visuels/img-bose.jpg" alt="Bose" loading="lazy"></div><div class="leg"><b>11</b><span>Bose</span></div><p class="role">3D · Blender</p></a><a class="tuile" href="projets/scrap.html"><div class="cadre"><img src="img/visuels/img-scrap.jpg" alt="SCRAP" loading="lazy"></div><div class="leg"><b>12</b><span>SCRAP</span></div><p class="role">Identité visuelle</p></a></div></section>
+<section class="apropos" id="apropos"><div class="grille"><div><h2 class="rv">À <em>propos</em></h2>
+<p class="rv">Je m'appelle <b>Jean Vandame</b>. Je termine un Mastère Direction Artistique / Motion Design à <b>LISAA Paris</b> et je suis assistant DA chez <b>TF1 Factory</b>, en alternance.</p>
+<p class="rv">J'aime les images qui claquent : motion design, illustration, 3D, print. Mon objectif : travailler pour les grandes chaînes et plateformes — TF1, Canal+, Netflix, Disney+.</p>
+<div class="puces rv"><span>Motion design</span><span>Illustration</span><span>3D · Blender</span><span>Print</span><span>Direction artistique</span></div></div>
+<div class="bloc-j rv" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#etoile"/></svg><small>Ouvert aux projets</small></div></div></section>
+<section class="contact" id="contact"><div class="grain"></div><h2>Parlons<br>projet</h2><a class="mail" href="mailto:jeanvand@gmail.com">jeanvand@gmail.com</a>
+<div class="pied"><span>© 2026 Jean Vandame</span><span>Motion design · Direction artistique · Paris</span></div></section>
+</main><script src="js/site.js"></script></body></html>
